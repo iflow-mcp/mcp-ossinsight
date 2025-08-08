@@ -1,5 +1,5 @@
 {
-  "name": "mcp-srv-ossinsight",
+  "name": "@iflow-mcp/mcp-srv-ossinsight",
   "version": "0.1.0",
   "description": "MCP server providing OSSInsight.io GitHub data analysis functionality",
   "type": "module",
